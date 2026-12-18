@@ -419,9 +419,8 @@ function App() {
     const customFurniture = {
       id: Date.now(),
       title: `Maxsus ${customType} (${customMaterial}, ${customColor})`,
-      desc: `${customWidth}x${customHeight} sm, ${customDrawers} tortma${hasMirror ? ", oyna" : ""}${
-        hasSoftClose ? ", yumshoq yopiluvchi" : ""
-      }`,
+      desc: `${customWidth}x${customHeight} sm, ${customDrawers} tortma${hasMirror ? ", oyna" : ""}${hasSoftClose ? ", yumshoq yopiluvchi" : ""
+        }`,
       details: `${customWidth}x${customHeight} sm | ${customDrawers} ta tortma`,
       price: calculateCustomPrice(),
       image: BUILDER_IMAGES[customType] || BUILDER_IMAGES.Shkaf,
@@ -432,17 +431,17 @@ function App() {
   const q = searchQuery.trim().toLowerCase()
   const matchingUsers = q
     ? users.filter(
-        (u) =>
-          u.fullName.toLowerCase().includes(q) ||
-          u.gmail.toLowerCase().includes(q) ||
-          u.phone.toLowerCase().includes(q)
-      )
+      (u) =>
+        u.fullName.toLowerCase().includes(q) ||
+        u.gmail.toLowerCase().includes(q) ||
+        u.phone.toLowerCase().includes(q)
+    )
     : []
 
   const matchingFurniture = q
     ? furnitureList.filter(
-        (f) => f.title.toLowerCase().includes(q) || f.desc.toLowerCase().includes(q)
-      )
+      (f) => f.title.toLowerCase().includes(q) || f.desc.toLowerCase().includes(q)
+    )
     : furnitureList
 
   return (
@@ -615,11 +614,10 @@ function App() {
                         type="button"
                         key={type}
                         onClick={() => setCustomType(type)}
-                        className={`py-2 px-3 rounded-xl border font-medium ${
-                          customType === type
+                        className={`py-2 px-3 rounded-xl border font-medium ${customType === type
                             ? "bg-amber-900 text-white border-amber-900"
                             : "bg-stone-50 text-stone-700"
-                        }`}
+                          }`}
                       >
                         {type}
                       </button>
@@ -830,11 +828,10 @@ function App() {
                       setAuthMode("login")
                       setAuthError("")
                     }}
-                    className={`py-2 rounded-lg text-xs font-bold ${
-                      authMode === "login"
+                    className={`py-2 rounded-lg text-xs font-bold ${authMode === "login"
                         ? "bg-amber-900 text-white shadow"
                         : "text-stone-600"
-                    }`}
+                      }`}
                   >
                     Ochilgan akkga kirish
                   </button>
@@ -844,11 +841,10 @@ function App() {
                       setAuthMode("register")
                       setAuthError("")
                     }}
-                    className={`py-2 rounded-lg text-xs font-bold ${
-                      authMode === "register"
+                    className={`py-2 rounded-lg text-xs font-bold ${authMode === "register"
                         ? "bg-amber-900 text-white shadow"
                         : "text-stone-600"
-                    }`}
+                      }`}
                   >
                     Yangi akk ochish
                   </button>
@@ -947,11 +943,10 @@ function App() {
                               setRegRole(role)
                               setAuthError("")
                             }}
-                            className={`py-2 rounded-xl text-xs font-semibold border ${
-                              regRole === role
+                            className={`py-2 rounded-xl text-xs font-semibold border ${regRole === role
                                 ? "bg-amber-900 text-white border-amber-900"
                                 : "bg-stone-50 text-stone-700"
-                            }`}
+                              }`}
                           >
                             {role}
                           </button>
@@ -1189,11 +1184,10 @@ function App() {
                             type="button"
                             key={r}
                             onClick={() => setBossAddRole(r)}
-                            className={`py-1.5 rounded-xl text-xs font-semibold border ${
-                              bossAddRole === r
+                            className={`py-1.5 rounded-xl text-xs font-semibold border ${bossAddRole === r
                                 ? "bg-amber-900 text-white border-amber-900"
                                 : "bg-stone-50 text-stone-700"
-                            }`}
+                              }`}
                           >
                             {r}
                           </button>
@@ -1380,9 +1374,8 @@ function App() {
         <div className="max-w-4xl mx-auto grid grid-cols-4 py-2 text-center">
           <button
             onClick={() => setActiveTab("home")}
-            className={`flex flex-col items-center gap-1 py-1 text-xs font-semibold ${
-              activeTab === "home" ? "text-amber-900" : "text-stone-400"
-            }`}
+            className={`flex flex-col items-center gap-1 py-1 text-xs font-semibold ${activeTab === "home" ? "text-amber-900" : "text-stone-400"
+              }`}
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" d="M3 10.5L12 3l9 7.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1v-9.5z" />
@@ -1392,9 +1385,8 @@ function App() {
 
           <button
             onClick={() => setActiveTab("star")}
-            className={`flex flex-col items-center gap-1 py-1 text-xs font-semibold ${
-              activeTab === "star" ? "text-amber-900" : "text-stone-400"
-            }`}
+            className={`flex flex-col items-center gap-1 py-1 text-xs font-semibold ${activeTab === "star" ? "text-amber-900" : "text-stone-400"
+              }`}
           >
             <svg
               className="w-6 h-6"
@@ -1414,9 +1406,8 @@ function App() {
 
           <button
             onClick={() => setActiveTab("search")}
-            className={`flex flex-col items-center gap-1 py-1 text-xs font-semibold ${
-              activeTab === "search" ? "text-amber-900" : "text-stone-400"
-            }`}
+            className={`flex flex-col items-center gap-1 py-1 text-xs font-semibold ${activeTab === "search" ? "text-amber-900" : "text-stone-400"
+              }`}
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z" />
@@ -1426,9 +1417,8 @@ function App() {
 
           <button
             onClick={() => setActiveTab("profile")}
-            className={`flex flex-col items-center gap-1 py-1 text-xs font-semibold ${
-              activeTab === "profile" ? "text-amber-900" : "text-stone-400"
-            }`}
+            className={`flex flex-col items-center gap-1 py-1 text-xs font-semibold ${activeTab === "profile" ? "text-amber-900" : "text-stone-400"
+              }`}
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
@@ -1441,4 +1431,4 @@ function App() {
   )
 }
 
-export default App
+export default App;
