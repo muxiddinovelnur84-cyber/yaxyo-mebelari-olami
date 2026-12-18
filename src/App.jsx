@@ -615,8 +615,8 @@ function App() {
                         key={type}
                         onClick={() => setCustomType(type)}
                         className={`py-2 px-3 rounded-xl border font-medium ${customType === type
-                            ? "bg-amber-900 text-white border-amber-900"
-                            : "bg-stone-50 text-stone-700"
+                          ? "bg-amber-900 text-white border-amber-900"
+                          : "bg-stone-50 text-stone-700"
                           }`}
                       >
                         {type}
@@ -829,8 +829,8 @@ function App() {
                       setAuthError("")
                     }}
                     className={`py-2 rounded-lg text-xs font-bold ${authMode === "login"
-                        ? "bg-amber-900 text-white shadow"
-                        : "text-stone-600"
+                      ? "bg-amber-900 text-white shadow"
+                      : "text-stone-600"
                       }`}
                   >
                     Ochilgan akkga kirish
@@ -842,8 +842,8 @@ function App() {
                       setAuthError("")
                     }}
                     className={`py-2 rounded-lg text-xs font-bold ${authMode === "register"
-                        ? "bg-amber-900 text-white shadow"
-                        : "text-stone-600"
+                      ? "bg-amber-900 text-white shadow"
+                      : "text-stone-600"
                       }`}
                   >
                     Yangi akk ochish
@@ -944,8 +944,8 @@ function App() {
                               setAuthError("")
                             }}
                             className={`py-2 rounded-xl text-xs font-semibold border ${regRole === role
-                                ? "bg-amber-900 text-white border-amber-900"
-                                : "bg-stone-50 text-stone-700"
+                              ? "bg-amber-900 text-white border-amber-900"
+                              : "bg-stone-50 text-stone-700"
                               }`}
                           >
                             {role}
@@ -1185,8 +1185,8 @@ function App() {
                             key={r}
                             onClick={() => setBossAddRole(r)}
                             className={`py-1.5 rounded-xl text-xs font-semibold border ${bossAddRole === r
-                                ? "bg-amber-900 text-white border-amber-900"
-                                : "bg-stone-50 text-stone-700"
+                              ? "bg-amber-900 text-white border-amber-900"
+                              : "bg-stone-50 text-stone-700"
                               }`}
                           >
                             {r}
@@ -1326,7 +1326,7 @@ function App() {
 
             <div>
               <label className="block text-xs font-semibold text-stone-700 mb-1">
-                Mijozning ism-familiyasi
+                Mijozning ism-familiyasii
               </label>
               <input
                 type="text"
